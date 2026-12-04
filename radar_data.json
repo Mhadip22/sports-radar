@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "morning_sent": false,
-  "last_update_id": 876446605,
+  "last_update_id": 876446606,
   "bankroll": {
     "initial": 83.29,
     "cash": 88.96,
@@ -19,14 +19,6 @@
     "Memphis Grizzlies",
     "Golden State Warriors"
   ],
-  "watchlist": {
-    "NCAA_401921879": {
-      "league": "NCAA",
-      "title": "WASH @ USC",
-      "fav_abbr": "USC",
-      "spread": -14.5,
-      "mins": 40
-    }
-  },
+  "watchlist": {},
   "alerted_ids": []
 }
