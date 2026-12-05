@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "morning_sent": true,
-  "last_update_id": 876446608,
+  "last_update_id": 876446609,
   "bankroll": {
     "initial": 83.29,
     "cash": 88.96,
@@ -19,6 +19,14 @@
     "Memphis Grizzlies",
     "Golden State Warriors"
   ],
-  "watchlist": {},
+  "watchlist": {
+    "NCAA_401920738": {
+      "league": "NCAA",
+      "title": "NU VS BYU",
+      "fav_abbr": "BYU",
+      "spread": -14.5,
+      "mins": 40
+    }
+  },
   "alerted_ids": []
 }
