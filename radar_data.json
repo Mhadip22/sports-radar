@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "morning_sent": true,
+  "date": "2026-12-08",
+  "morning_sent": false,
   "last_update_id": 876446610,
   "bankroll": {
     "initial": 83.29,
@@ -19,14 +19,6 @@
     "Memphis Grizzlies",
     "Golden State Warriors"
   ],
-  "watchlist": {
-    "NBA_401937104": {
-      "league": "NBA",
-      "title": "CHA @ TOR",
-      "fav_abbr": "TOR",
-      "spread": -6.5,
-      "mins": 48
-    }
-  },
+  "watchlist": {},
   "alerted_ids": []
 }
