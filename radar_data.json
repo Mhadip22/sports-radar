@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "morning_sent": true,
+  "date": "2026-12-09",
+  "morning_sent": false,
   "last_update_id": 876446610,
   "bankroll": {
     "initial": 83.29,
@@ -19,42 +19,6 @@
     "Memphis Grizzlies",
     "Golden State Warriors"
   ],
-  "watchlist": {
-    "NCAA_401906764": {
-      "league": "NCAA",
-      "title": "ALA VS HOU",
-      "fav_abbr": "HOU",
-      "spread": -11.5,
-      "mins": 40
-    },
-    "NCAA_401921883": {
-      "league": "NCAA",
-      "title": "ILL @ MINN",
-      "fav_abbr": "ILL",
-      "spread": -11.5,
-      "mins": 40
-    },
-    "NCAA_401921884": {
-      "league": "NCAA",
-      "title": "NEB @ PSU",
-      "fav_abbr": "NEB",
-      "spread": -7.5,
-      "mins": 40
-    },
-    "NCAA_401906786": {
-      "league": "NCAA",
-      "title": "UGA VS DUKE",
-      "fav_abbr": "DUKE",
-      "spread": -12.5,
-      "mins": 40
-    },
-    "NCAA_401917563": {
-      "league": "NCAA",
-      "title": "USC @ USD",
-      "fav_abbr": "USC",
-      "spread": -10.5,
-      "mins": 40
-    }
-  },
+  "watchlist": {},
   "alerted_ids": []
 }
