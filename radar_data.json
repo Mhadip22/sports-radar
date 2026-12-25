@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "morning_sent": false,
+  "morning_sent": true,
   "last_update_id": 876446610,
   "bankroll": {
     "initial": 83.29,
@@ -19,6 +19,14 @@
     "Memphis Grizzlies",
     "Golden State Warriors"
   ],
-  "watchlist": {},
+  "watchlist": {
+    "NBA_401909098": {
+      "league": "NBA",
+      "title": "MIA @ BOS",
+      "fav_abbr": "BOS",
+      "spread": -6.5,
+      "mins": 48
+    }
+  },
   "alerted_ids": []
 }
