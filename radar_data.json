@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "morning_sent": true,
+  "date": "2026-12-28",
+  "morning_sent": false,
   "last_update_id": 876446611,
   "bankroll": {
     "initial": 83.29,
@@ -19,35 +19,6 @@
     "Memphis Grizzlies",
     "Golden State Warriors"
   ],
-  "watchlist": {
-    "NBA_401910196": {
-      "league": "NBA",
-      "title": "WSH @ CLE",
-      "fav_abbr": "CLE",
-      "spread": -11.5,
-      "mins": 48
-    },
-    "NBA_401910197": {
-      "league": "NBA",
-      "title": "CHA @ MIA",
-      "fav_abbr": "MIA",
-      "spread": -9.5,
-      "mins": 48
-    },
-    "NBA_401910198": {
-      "league": "NBA",
-      "title": "BKN @ NY",
-      "fav_abbr": "NY",
-      "spread": -11.5,
-      "mins": 48
-    },
-    "NBA_401910203": {
-      "league": "NBA",
-      "title": "IND @ DEN",
-      "fav_abbr": "DEN",
-      "spread": -10.5,
-      "mins": 48
-    }
-  },
+  "watchlist": {},
   "alerted_ids": []
 }
