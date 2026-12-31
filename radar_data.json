@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "morning_sent": false,
+  "morning_sent": true,
   "last_update_id": 876446611,
   "bankroll": {
     "initial": 83.29,
