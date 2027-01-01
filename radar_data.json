@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "morning_sent": false,
+  "morning_sent": true,
   "last_update_id": 876446612,
   "bankroll": {
     "initial": 83.29,
@@ -20,12 +20,185 @@
     "Golden State Warriors"
   ],
   "watchlist": {
-    "NBA_401910232": {
-      "league": "NBA",
-      "title": "LAL @ NO",
-      "fav_abbr": "LAL",
-      "spread": -10.5,
-      "mins": 48
+    "ATP_187985": {
+      "league": "ATP",
+      "title": "Anna Kalinskaya vs TBD",
+      "fav_player": "Anna Kalinskaya"
+    },
+    "ATP_187986": {
+      "league": "ATP",
+      "title": "TBD vs Elena Rybakina",
+      "fav_player": "Elena Rybakina"
+    },
+    "ATP_187987": {
+      "league": "ATP",
+      "title": "Marta Kostyuk vs TBD",
+      "fav_player": "Marta Kostyuk"
+    },
+    "ATP_187988": {
+      "league": "ATP",
+      "title": "TBD vs Naomi Osaka",
+      "fav_player": "Naomi Osaka"
+    },
+    "ATP_187989": {
+      "league": "ATP",
+      "title": "Marie Bouzkova vs TBD",
+      "fav_player": "Marie Bouzkova"
+    },
+    "ATP_187990": {
+      "league": "ATP",
+      "title": "TBD vs Aryna Sabalenka",
+      "fav_player": "Aryna Sabalenka"
+    },
+    "ATP_187991": {
+      "league": "ATP",
+      "title": "TBD vs Zheng Qinwen",
+      "fav_player": "Zheng Qinwen"
+    },
+    "ATP_187992": {
+      "league": "ATP",
+      "title": "TBD vs Iga Swiatek",
+      "fav_player": "Iga Swiatek"
+    },
+    "ATP_187993": {
+      "league": "ATP",
+      "title": "Diana Shnaider vs TBD",
+      "fav_player": "Diana Shnaider"
+    },
+    "ATP_187994": {
+      "league": "ATP",
+      "title": "TBD vs Jelena Ostapenko",
+      "fav_player": "Jelena Ostapenko"
+    },
+    "ATP_187995": {
+      "league": "ATP",
+      "title": "Leylah Fernandez vs TBD",
+      "fav_player": "Leylah Fernandez"
+    },
+    "ATP_187996": {
+      "league": "ATP",
+      "title": "TBD vs Karolina Muchova",
+      "fav_player": "Karolina Muchova"
+    },
+    "ATP_187997": {
+      "league": "ATP",
+      "title": "Jessica Pegula vs TBD",
+      "fav_player": "Jessica Pegula"
+    },
+    "ATP_187998": {
+      "league": "ATP",
+      "title": "TBD vs Emma Navarro",
+      "fav_player": "Emma Navarro"
+    },
+    "ATP_187999": {
+      "league": "ATP",
+      "title": "Amanda Anisimova vs TBD",
+      "fav_player": "Amanda Anisimova"
+    },
+    "ATP_188000": {
+      "league": "ATP",
+      "title": "Mirra Andreeva vs TBD",
+      "fav_player": "Mirra Andreeva"
+    },
+    "ATP_187769": {
+      "league": "ATP",
+      "title": "Adolfo Daniel Vallejo vs Alexander Zverev",
+      "fav_player": "Alexander Zverev"
+    },
+    "ATP_187772": {
+      "league": "ATP",
+      "title": "Alexei Popyrin vs Taylor Fritz",
+      "fav_player": "Taylor Fritz"
+    },
+    "ATP_187773": {
+      "league": "ATP",
+      "title": "Daniil Medvedev vs Denis Shapovalov",
+      "fav_player": "Daniil Medvedev"
+    },
+    "ATP_187774": {
+      "league": "ATP",
+      "title": "Ignacio Buse vs Ugo Humbert",
+      "fav_player": "Ignacio Buse"
+    },
+    "ATP_187780": {
+      "league": "ATP",
+      "title": "TBD vs Matteo Arnaldi",
+      "fav_player": "Matteo Arnaldi"
+    },
+    "ATP_187782": {
+      "league": "ATP",
+      "title": "Learner Tien vs Tomas Machac",
+      "fav_player": "Learner Tien"
+    },
+    "ATP_187789": {
+      "league": "ATP",
+      "title": "James Duckworth vs Brandon Nakashima",
+      "fav_player": "Brandon Nakashima"
+    },
+    "ATP_187790": {
+      "league": "ATP",
+      "title": "Alex de Minaur vs Thiago Agustin Tirante",
+      "fav_player": "Alex de Minaur"
+    },
+    "ATP_187800": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P1"
+    },
+    "ATP_187801": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P2"
+    },
+    "ATP_187802": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P2"
+    },
+    "ATP_187808": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P1"
+    },
+    "ATP_187809": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P1"
+    },
+    "ATP_187810": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P2"
+    },
+    "ATP_187812": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P2"
+    },
+    "ATP_187813": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P1"
+    },
+    "ATP_188017": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P1"
+    },
+    "ATP_188022": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P2"
+    },
+    "ATP_188027": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P2"
+    },
+    "ATP_188029": {
+      "league": "ATP",
+      "title": "P1 vs P2",
+      "fav_player": "P1"
     }
   },
   "alerted_ids": []
