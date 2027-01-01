@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "morning_sent": true,
-  "last_update_id": 876446611,
+  "date": "2027-01-01",
+  "morning_sent": false,
+  "last_update_id": 876446612,
   "bankroll": {
     "initial": 83.29,
     "cash": 88.96,
@@ -19,6 +19,14 @@
     "Memphis Grizzlies",
     "Golden State Warriors"
   ],
-  "watchlist": {},
+  "watchlist": {
+    "NBA_401910232": {
+      "league": "NBA",
+      "title": "LAL @ NO",
+      "fav_abbr": "LAL",
+      "spread": -10.5,
+      "mins": 48
+    }
+  },
   "alerted_ids": []
 }
